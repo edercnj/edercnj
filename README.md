@@ -1,68 +1,56 @@
-<h1 align="center">Eder Junior</h1>
-<h3 align="center">Senior Software Architect · Fintech & Distributed Systems</h3>
+# Eder Junior
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/eder-nunes-júnior-629a562b/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:edercnj@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/edercnj">
-    <img alt="Profile views" src="https://komarev.com/ghpvc/?username=edercnj&style=for-the-badge&color=0A66C2&label=Profile+views"/>
-  </a>
-</p>
+**Tech Manager & Software Architect**
+
+Payments · Distributed Systems · Engineering Leadership
+
+[LinkedIn](https://www.linkedin.com/in/eder-nunes-junior-629a562b/) · [Email](mailto:edercnj@gmail.com)
 
 ---
 
-### 👨‍💻 About
+## Building systems that last
 
-Senior architect focused on **event-driven payment platforms** and **PCI-DSS-compliant** infrastructure. I work where domain complexity, regulatory pressure, and high-throughput systems collide — designing services that need to be observable, evolvable, and resilient by default.
+**Reliable payments need sound architecture and strong teams.**
 
-Based in Porto Alegre, Brazil 🇧🇷 · Open to async collaboration on AI, hexagonal-architecture-based systems.
+I'm a Tech Manager at Cielo and software architect working across payment platforms and distributed systems. I lead technical platform evolution, collaborate with engineering leaders and support team growth. My background includes high-availability systems that process thousands of financial transactions daily.
 
-### 🚀 Currently
+I focus on **resilient, observable and evolvable services**, combining domain-driven design, event-driven architecture and PCI-DSS-compliant infrastructure.
 
-- 🏗️  Architecting an **event-sourced payments platform** (DDD + hexagonal architecture)
-- 📐 Exploring **Spec-Driven Development** workflows for AI coding agents
-- ✍️  Writing about distributed systems, fintech modernization, and ADR-driven documentation
+### At a glance
+
+| Payment systems | Engineering leadership |
+| :--- | :--- |
+| High availability, low latency and observability | Technical alignment, engineering practices and continuous learning |
+
+### Currently
+
+**Architecture** · Architecting an event-sourced payments platform with DDD and hexagonal architecture
+
+**AI workflows** · Exploring spec-driven development for AI coding agents
+
+**Writing** · Distributed systems, fintech modernization and ADR-driven documentation
+
+Based in Porto Alegre, Brazil · Open to async collaboration on AI and hexagonal-architecture-based systems
 
 ---
 
-### 🧰 Tech Stack
+## Tech stack
 
 **Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java, C#, TypeScript, Go, Python](https://skillicons.dev/icons?i=java,cs,ts,go,py)
 
 **Frameworks & Runtimes**
 
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=for-the-badge&logo=quarkus&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+<img src="https://skillicons.dev/icons?i=spring" alt="Spring Boot" height="48"> <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/quarkus-auto.svg" alt="Quarkus" height="48"> <img src="https://skillicons.dev/icons?i=dotnet,nodejs" alt=".NET, Node.js" height="48">
 
 **Data & Messaging**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="48"> <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/oracle-auto.svg" alt="Oracle" height="48"> <img src="https://skillicons.dev/icons?i=mongodb,redis,kafka,rabbitmq" alt="MongoDB, Redis, Kafka, RabbitMQ" height="48">
 
 **Cloud & Infrastructure**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS, Kubernetes, Docker, Terraform, Nginx, Linux](https://skillicons.dev/icons?i=aws,kubernetes,docker,terraform,nginx,linux)
 
 **Practices**
 
