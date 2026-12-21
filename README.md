@@ -79,8 +79,8 @@ Based in Porto Alegre, Brazil 🇧🇷 · Open to async collaboration on AI, hex
   <img src="https://streak-stats.demolab.com/?user=edercnj&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.shion.dev/api?username=edercnj&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
-  <img height="170em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=edercnj&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="170em" src="https://github-stats-extended.vercel.app/api?username=edercnj&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"/>
+  <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=edercnj&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 </p>
 <p align="center">
   <picture>
