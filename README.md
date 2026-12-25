@@ -82,15 +82,16 @@ Based in Porto Alegre, Brazil · Open to async collaboration on AI and hexagonal
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 December 2026 - To: 23 December 2026
+From: 17 December 2026 - To: 24 December 2026
 
-Other        59 hrs 43 mins        ████████████▒░░░░░░░░░░░░   49.70 %
-Java         15 hrs 40 mins        ███▒░░░░░░░░░░░░░░░░░░░░░   13.05 %
-TypeScript   10 hrs 41 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   08.89 %
-Python       3 hrs 17 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.73 %
-JavaScript   2 hrs 53 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.40 %
-HTML         58 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.81 %
-CSS          52 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.73 %
+Other        65 hrs 46 mins        ██████████████░░░░░░░░░░░   56.64 %
+Java         8 hrs 18 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.16 %
+TypeScript   6 hrs 27 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.56 %
+Python       3 hrs 1 min           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.61 %
+Bash         3 hrs 1 min           ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.60 %
+HTML         58 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.84 %
+JavaScript   57 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.83 %
+CSS          47 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.68 %
 ```
 
 <!--END_SECTION:waka-->
